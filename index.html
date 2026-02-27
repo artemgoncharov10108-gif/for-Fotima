@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Для тебя ❤️</h1>
+    <p>Этот сайт я сделал специально для тебя</p>
+</header>
+
+<section class="section">
+    <h2>Мы📸</h2>
+    <div class="gallery">
+        <img src="image1.jpg" alt="">
+        <img src="image 2.jpg" alt="">
+    </div>
+</section>
+
+<section class="section">
+    <h2>Немного обо мне</h2>
+    <p>
+        Меня зовут Тёма. По характеру я серьёзный человек —
+я не люблю пустых слов и стараюсь всегда быть честным
+с собой и с теми, кто мне дорог.
+
+Я увлекаюсь веб-дизайном и технологиями, мне нравится
+создавать что-то своими руками и постоянно развиваться.
+
+Фотима… этот сайт я сделал сам специально для тебя.
+Потому что ты стала для меня по-настоящему особенным человеком.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Самое важное 💌</h2>
+    <p>
+        Ты мне очень нравишься. Мне хорошо рядом с тобой.
+    </p>
+
+    <button onclick="showSecret()">Нажми сюда</button>
+    <div id="secret">Я влюбился в тебя ❤️</div>
+</section>
+
+<script>
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+</script>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.innerHTML = "💖";
+    heart.classList.add("heart");
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
